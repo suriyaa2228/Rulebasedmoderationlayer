@@ -1,0 +1,132 @@
+.app-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  flex: 1;
+}
+
+.app-header {
+  text-align: center;
+  padding: var(--space-4) 0;
+}
+
+.app-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-2);
+}
+
+.app-header p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  flex: 1;
+}
+
+@media (min-width: 992px) {
+  .dashboard {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.panel-header {
+  margin-bottom: var(--space-4);
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.result-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 200px;
+  color: var(--text-muted);
+  font-style: italic;
+  border: 1px dashed var(--glass-border);
+  border-radius: var(--radius-md);
+}
+
+.result-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.result-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.result-field label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.result-value {
+  padding: var(--space-3);
+  background: rgba(0,0,0,0.3);
+  border-radius: var(--radius-sm);
+  font-family: monospace;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.findings-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.finding-item {
+  background: rgba(255,255,255,0.05);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.finding-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.finding-meta {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  display: flex;
+  gap: var(--space-2);
+}
+
+.error-banner {
+  background: var(--status-block-bg);
+  color: var(--status-block);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  margin-bottom: var(--space-4);
+}
+
+.fade-in {
+  animation: fadeIn var(--transition-normal);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
